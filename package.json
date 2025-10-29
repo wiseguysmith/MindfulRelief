@@ -1,0 +1,30 @@
+{
+  "name": "mindfulrelief-protocol",
+  "version": "1.0.0",
+  "description": "MindfulRelief - A decentralized donation platform with transparency and impact tracking",
+  "private": true,
+  "workspaces": [
+    "contracts",
+    "frontend"
+  ],
+  "scripts": {
+    "test": "npm run test --workspaces",
+    "build": "npm run build --workspaces",
+    "dev": "npm run dev --workspace=frontend"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wiseguysmith/MindfulRelief"
+  },
+  "keywords": [
+    "web3",
+    "donation",
+    "charity",
+    "blockchain",
+    "ethereum",
+    "usdc"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
